@@ -2,6 +2,12 @@
   "name": "six-seasons-and-a-guess",
   "main": "worker/index.ts",
   "compatibility_date": "2025-03-01",
+  // dist/ is gitignored, so build the Vite app before every deploy/dev run.
+  // This keeps `npx wrangler deploy` working in Cloudflare Workers Builds
+  // even when no separate build command is configured in the dashboard.
+  "build": {
+    "command": "pnpm install --frozen-lockfile && pnpm build"
+  },
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS"
