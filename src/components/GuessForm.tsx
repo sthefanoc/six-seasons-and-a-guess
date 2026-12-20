@@ -2,7 +2,7 @@ import { useEffect, useId, useState, type FormEvent } from 'react';
 import { CheckCircle2, Send } from 'lucide-react';
 import type { DailyGameState } from '../types/game';
 import { MAX_ATTEMPTS, getTotalLinesRevealed } from '../lib/gameEngine';
-import { SEASONS, getEpisodesForSeason } from '../lib/puzzleLoader';
+import { SEASONS, getDescription, getEpisodesForSeason } from '../lib/puzzleLoader';
 
 interface GuessFormProps {
   gameState: DailyGameState;
@@ -60,9 +60,10 @@ export function GuessForm({
   const currentAttemptNumber = gameState.attempts.length + 1;
   const sentencesUsed = getTotalLinesRevealed(gameState);
 
+  const epMeta = episodesInSeason.find((e) => e.episode === selectedEpisode);
+
   const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
-    const epMeta = episodesInSeason.find((e) => e.episode === selectedEpisode);
     if (!epMeta) return;
     onSubmitGuess(selectedSeason, selectedEpisode, epMeta.title);
   };
@@ -161,6 +162,15 @@ export function GuessForm({
               })}
             </select>
           </div>
+        </div>
+
+        <div role="status" className="rounded-md border-l-4 border-[#d5aa29] bg-[#faf1cf] px-4 py-3 text-sm leading-relaxed text-[#343127]">
+          {epMeta && (
+            <>
+              <h3 className="font-bold text-[#1b4332]">{epMeta.title}</h3>
+              <p>{getDescription(epMeta.title)}</p>
+            </>
+          )}
         </div>
 
         {errorMessage && (
