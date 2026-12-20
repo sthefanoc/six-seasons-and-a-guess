@@ -1,3 +1,4 @@
+import { getDescription } from '../lib/puzzleLoader';
 import {
   Archive,
   Award,
@@ -166,6 +167,10 @@ export function EpisodeDossier({
               </span>
             )}
           </div>
+
+          <p className="mt-3 text-sm leading-relaxed text-[#343127]">
+            {getDescription(episodeMeta.title)}
+          </p>
 
           <dl className="mt-3.5 grid grid-cols-1 gap-3 text-xs sm:grid-cols-2">
             <div className="flex items-start gap-2">

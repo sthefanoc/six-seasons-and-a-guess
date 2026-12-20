@@ -180,7 +180,10 @@ describe('App full daily flow with Pause Point bonus round & study session archi
 
     // Attempt 2: Season 3 (still selected & confirmed!), Episode 4 (Remedial Chaos Theory - correct!)
     expect(screen.getByLabelText(/season/i)).toHaveValue('3');
+    expect(screen.getByText(/Model UN showdown/)).toBeInTheDocument();
     await user.selectOptions(screen.getByLabelText(/^episode$/i), '4');
+    expect(screen.queryByText(/Model UN showdown/)).toBeNull();
+    expect(screen.getByText(/who gets the pizza/)).toBeInTheDocument();
     await user.click(screen.getByRole('button', { name: /submit guess/i }));
 
     // Pause Point bonus round now appears BEFORE revealing timestamps or the report card
@@ -233,6 +236,7 @@ describe('App full daily flow with Pause Point bonus round & study session archi
     // Lock in minute 13 (one minute off the real 12:34 → still counts)
     await lockInMinute(user, 13);
 
+    expect(await screen.findByText(/who gets the pizza/)).toBeInTheDocument();
     // Complete Episode Report Card, timestamps, dual streaks & share button revealed!
     await waitFor(() => {
       expect(
@@ -785,4 +789,10 @@ describe('App full daily flow with Pause Point bonus round & study session archi
       ),
     ).toMatchObject({ postGamePromptDismissed: true });
   });
+});
+
+it('has a description for every episode', () => {
+  for (const { title } of puzzleLoader.ALL_EPISODES) {
+    expect(puzzleLoader.getDescription(title), title).toMatch(/\S/);
+  }
 });
