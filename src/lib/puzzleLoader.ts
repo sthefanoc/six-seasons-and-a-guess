@@ -1,3 +1,4 @@
+import descriptions from '../data/descriptions.json';
 import episodesData from '../data/episodes.json';
 import type { DailyPuzzle, EpisodeMeta, TranscriptLine } from '../types/game';
 import { getDailyScheduleSlot } from './dateUtils';
@@ -92,4 +93,9 @@ export async function fetchDailyPuzzle(dateKey: string): Promise<DailyPuzzle> {
     episodeMeta,
     lines,
   };
+}
+
+export function getDescription(title: string): string | undefined {
+  const byTitle: Record<string, string> = descriptions;
+  return byTitle[title];
 }
