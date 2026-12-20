@@ -1,0 +1,1448 @@
+[
+  {
+    "season": 1,
+    "episode": 1,
+    "title": "Pilot",
+    "director": "Anthony Russo, Joe Russo",
+    "writers": [
+      "Dan Harmon"
+    ],
+    "airDate": "2009-09-17",
+    "usViewers": 7.89,
+    "lineCount": 374,
+    "runtimeSeconds": 1251
+  },
+  {
+    "season": 1,
+    "episode": 2,
+    "title": "Spanish 101",
+    "director": "Joe Russo",
+    "writers": [
+      "Dan Harmon"
+    ],
+    "airDate": "2009-09-24",
+    "usViewers": 5.39,
+    "lineCount": 303,
+    "runtimeSeconds": 1268
+  },
+  {
+    "season": 1,
+    "episode": 3,
+    "title": "Introduction to Film",
+    "director": "Anthony Russo",
+    "writers": [
+      "Tim Hobert",
+      "Jon Pollack"
+    ],
+    "airDate": "2009-10-01",
+    "usViewers": 5.86,
+    "lineCount": 344,
+    "runtimeSeconds": 1267
+  },
+  {
+    "season": 1,
+    "episode": 4,
+    "title": "Social Psychology",
+    "director": "Anthony Russo",
+    "writers": [
+      "Liz Cackowski"
+    ],
+    "airDate": "2009-10-08",
+    "usViewers": 4.87,
+    "lineCount": 394,
+    "runtimeSeconds": 1340
+  },
+  {
+    "season": 1,
+    "episode": 5,
+    "title": "Advanced Criminal Law",
+    "director": "Joe Russo",
+    "writers": [
+      "Andrew Guest"
+    ],
+    "airDate": "2009-10-15",
+    "usViewers": 5.01,
+    "lineCount": 346,
+    "runtimeSeconds": 1267
+  },
+  {
+    "season": 1,
+    "episode": 6,
+    "title": "Football, Feminism and You",
+    "director": "Joe Russo",
+    "writers": [
+      "Hilary Winston"
+    ],
+    "airDate": "2009-10-22",
+    "usViewers": 5.04,
+    "lineCount": 368,
+    "runtimeSeconds": 1260
+  },
+  {
+    "season": 1,
+    "episode": 7,
+    "title": "Introduction to Statistics",
+    "director": "Justin Lin",
+    "writers": [
+      "Tim Hobert",
+      "Jon Pollack"
+    ],
+    "airDate": "2009-10-29",
+    "usViewers": 5.32,
+    "lineCount": 370,
+    "runtimeSeconds": 1266
+  },
+  {
+    "season": 1,
+    "episode": 8,
+    "title": "Home Economics",
+    "director": "Anthony Russo",
+    "writers": [
+      "Lauren Pomerantz"
+    ],
+    "airDate": "2009-11-05",
+    "usViewers": 5.45,
+    "lineCount": 363,
+    "runtimeSeconds": 1262
+  },
+  {
+    "season": 1,
+    "episode": 9,
+    "title": "Debate 109",
+    "director": "Joe Russo",
+    "writers": [
+      "Tim Hobert"
+    ],
+    "airDate": "2009-11-12",
+    "usViewers": 5.09,
+    "lineCount": 319,
+    "runtimeSeconds": 1268
+  },
+  {
+    "season": 1,
+    "episode": 10,
+    "title": "Environmental Science",
+    "director": "Seth Gordon",
+    "writers": [
+      "Zach Paez"
+    ],
+    "airDate": "2009-11-19",
+    "usViewers": 4.86,
+    "lineCount": 334,
+    "runtimeSeconds": 1269
+  },
+  {
+    "season": 1,
+    "episode": 11,
+    "title": "The Politics of Human Sexuality",
+    "director": "Anthony Russo",
+    "writers": [
+      "Hilary Winston"
+    ],
+    "airDate": "2009-12-03",
+    "usViewers": 5.42,
+    "lineCount": 349,
+    "runtimeSeconds": 1267
+  },
+  {
+    "season": 1,
+    "episode": 12,
+    "title": "Comparative Religion",
+    "director": "Adam Davidson",
+    "writers": [
+      "Liz Cackowski"
+    ],
+    "airDate": "2009-12-10",
+    "usViewers": 5.51,
+    "lineCount": 352,
+    "runtimeSeconds": 1267
+  },
+  {
+    "season": 1,
+    "episode": 13,
+    "title": "Investigative Journalism",
+    "director": "Joe Russo",
+    "writers": [
+      "Jon Pollack",
+      "Tim Hobert"
+    ],
+    "airDate": "2010-01-14",
+    "usViewers": 5.42,
+    "lineCount": 364,
+    "runtimeSeconds": 1253
+  },
+  {
+    "season": 1,
+    "episode": 14,
+    "title": "Interpretive Dance",
+    "director": "Justin Lin",
+    "writers": [
+      "Lauren Pomerantz"
+    ],
+    "airDate": "2010-01-21",
+    "usViewers": 4.75,
+    "lineCount": 364,
+    "runtimeSeconds": 1232
+  },
+  {
+    "season": 1,
+    "episode": 15,
+    "title": "Romantic Expressionism",
+    "director": "Joe Russo",
+    "writers": [
+      "Andrew Guest"
+    ],
+    "airDate": "2010-02-04",
+    "usViewers": 5.23,
+    "lineCount": 379,
+    "runtimeSeconds": 1268
+  },
+  {
+    "season": 1,
+    "episode": 16,
+    "title": "Communication Studies",
+    "director": "Adam Davidson",
+    "writers": [
+      "Chris McKenna"
+    ],
+    "airDate": "2010-02-11",
+    "usViewers": 5.15,
+    "lineCount": 347,
+    "runtimeSeconds": 1256
+  },
+  {
+    "season": 1,
+    "episode": 17,
+    "title": "Physical Education",
+    "director": "Anthony Russo",
+    "writers": [
+      "Jessie Miller"
+    ],
+    "airDate": "2010-03-04",
+    "usViewers": 5.02,
+    "lineCount": 358,
+    "runtimeSeconds": 1268
+  },
+  {
+    "season": 1,
+    "episode": 18,
+    "title": "Basic Genealogy",
+    "director": "Ken Whittingham",
+    "writers": [
+      "Karey Dornetto"
+    ],
+    "airDate": "2010-03-11",
+    "usViewers": 4.6,
+    "lineCount": 402,
+    "runtimeSeconds": 1245
+  },
+  {
+    "season": 1,
+    "episode": 19,
+    "title": "Beginner Pottery",
+    "director": "Anthony Russo",
+    "writers": [
+      "Hilary Winston"
+    ],
+    "airDate": "2010-03-18",
+    "usViewers": 5.07,
+    "lineCount": 372,
+    "runtimeSeconds": 1268
+  },
+  {
+    "season": 1,
+    "episode": 20,
+    "title": "The Science of Illusion",
+    "director": "Adam Davidson",
+    "writers": [
+      "Zach Paez"
+    ],
+    "airDate": "2010-03-25",
+    "usViewers": 5.07,
+    "lineCount": 387,
+    "runtimeSeconds": 1243
+  },
+  {
+    "season": 1,
+    "episode": 21,
+    "title": "Contemporary American Poultry",
+    "director": "Tristram Shapeero",
+    "writers": [
+      "Emily Cutler",
+      "Karey Dornetto"
+    ],
+    "airDate": "2010-04-22",
+    "usViewers": 3.67,
+    "lineCount": 406,
+    "runtimeSeconds": 1265
+  },
+  {
+    "season": 1,
+    "episode": 22,
+    "title": "The Art of Discourse",
+    "director": "Adam Davidson",
+    "writers": [
+      "Chris McKenna"
+    ],
+    "airDate": "2010-04-29",
+    "usViewers": 4.36,
+    "lineCount": 381,
+    "runtimeSeconds": 1267
+  },
+  {
+    "season": 1,
+    "episode": 23,
+    "title": "Modern Warfare",
+    "director": "Justin Lin",
+    "writers": [
+      "Emily Cutler"
+    ],
+    "airDate": "2010-05-06",
+    "usViewers": 4.35,
+    "lineCount": 318,
+    "runtimeSeconds": 1251
+  },
+  {
+    "season": 1,
+    "episode": 24,
+    "title": "English as a Second Language",
+    "director": "Gail Mancuso",
+    "writers": [
+      "Tim Hobert"
+    ],
+    "airDate": "2010-05-13",
+    "usViewers": 4.49,
+    "lineCount": 360,
+    "runtimeSeconds": 1255
+  },
+  {
+    "season": 1,
+    "episode": 25,
+    "title": "Pascal's Triangle Revisited",
+    "director": "Joe Russo",
+    "writers": [
+      "Hilary Winston"
+    ],
+    "airDate": "2010-05-20",
+    "usViewers": 4.43,
+    "lineCount": 368,
+    "runtimeSeconds": 1267
+  },
+  {
+    "season": 2,
+    "episode": 1,
+    "title": "Anthropology 101",
+    "director": "Joe Russo",
+    "writers": [
+      "Chris McKenna"
+    ],
+    "airDate": "2010-09-23",
+    "usViewers": 5,
+    "lineCount": 339,
+    "runtimeSeconds": 1209
+  },
+  {
+    "season": 2,
+    "episode": 2,
+    "title": "Accounting for Lawyers",
+    "director": "Joe Russo",
+    "writers": [
+      "Emily Cutler"
+    ],
+    "airDate": "2010-09-30",
+    "usViewers": 4.53,
+    "lineCount": 355,
+    "runtimeSeconds": 1267
+  },
+  {
+    "season": 2,
+    "episode": 3,
+    "title": "The Psychology of Letting Go",
+    "director": "Anthony Russo",
+    "writers": [
+      "Hilary Winston"
+    ],
+    "airDate": "2010-10-07",
+    "usViewers": 4.2,
+    "lineCount": 361,
+    "runtimeSeconds": 1264
+  },
+  {
+    "season": 2,
+    "episode": 4,
+    "title": "Basic Rocket Science",
+    "director": "Anthony Russo",
+    "writers": [
+      "Andy Bobrow"
+    ],
+    "airDate": "2010-10-14",
+    "usViewers": 4.81,
+    "lineCount": 295,
+    "runtimeSeconds": 1262
+  },
+  {
+    "season": 2,
+    "episode": 5,
+    "title": "Messianic Myths and Ancient Peoples",
+    "director": "Tristram Shapeero",
+    "writers": [
+      "Andrew Guest"
+    ],
+    "airDate": "2010-10-21",
+    "usViewers": 4.46,
+    "lineCount": 365,
+    "runtimeSeconds": 1252
+  },
+  {
+    "season": 2,
+    "episode": 6,
+    "title": "Epidemiology",
+    "director": "Anthony Hemingway",
+    "writers": [
+      "Karey Dornetto"
+    ],
+    "airDate": "2010-10-28",
+    "usViewers": 5.64,
+    "lineCount": 348,
+    "runtimeSeconds": 1266
+  },
+  {
+    "season": 2,
+    "episode": 7,
+    "title": "Aerodynamics of Gender",
+    "director": "Tristram Shapeero",
+    "writers": [
+      "Adam Countee"
+    ],
+    "airDate": "2010-11-04",
+    "usViewers": 4.61,
+    "lineCount": 382,
+    "runtimeSeconds": 1265
+  },
+  {
+    "season": 2,
+    "episode": 8,
+    "title": "Cooperative Calligraphy",
+    "director": "Joe Russo",
+    "writers": [
+      "Megan Ganz"
+    ],
+    "airDate": "2010-11-11",
+    "usViewers": 4.53,
+    "lineCount": 394,
+    "runtimeSeconds": 1263
+  },
+  {
+    "season": 2,
+    "episode": 9,
+    "title": "Conspiracy Theories and Interior Design",
+    "director": "Adam Davidson",
+    "writers": [
+      "Chris McKenna"
+    ],
+    "airDate": "2010-11-18",
+    "usViewers": 4.41,
+    "lineCount": 359,
+    "runtimeSeconds": 1265
+  },
+  {
+    "season": 2,
+    "episode": 10,
+    "title": "Mixology Certification",
+    "director": "Jay Chandrasekhar",
+    "writers": [
+      "Andy Bobrow"
+    ],
+    "airDate": "2010-12-02",
+    "usViewers": 4.55,
+    "lineCount": 390,
+    "runtimeSeconds": 1233
+  },
+  {
+    "season": 2,
+    "episode": 11,
+    "title": "Abed's Uncontrollable Christmas",
+    "director": "Duke Johnson",
+    "writers": [
+      "Dino Stamatopoulos",
+      "Dan Harmon"
+    ],
+    "airDate": "2010-12-09",
+    "usViewers": 4.29,
+    "lineCount": 355,
+    "runtimeSeconds": 1274
+  },
+  {
+    "season": 2,
+    "episode": 12,
+    "title": "Asian Population Studies",
+    "director": "Anthony Russo",
+    "writers": [
+      "Emily Cutler"
+    ],
+    "airDate": "2011-01-20",
+    "usViewers": 4.73,
+    "lineCount": 398,
+    "runtimeSeconds": 1266
+  },
+  {
+    "season": 2,
+    "episode": 13,
+    "title": "Celebrity Pharmacology",
+    "director": "Fred Goss",
+    "writers": [
+      "Hilary Winston"
+    ],
+    "airDate": "2011-01-27",
+    "usViewers": 4.59,
+    "lineCount": 371,
+    "runtimeSeconds": 1229
+  },
+  {
+    "season": 2,
+    "episode": 14,
+    "title": "Advanced Dungeons & Dragons",
+    "director": "Joe Russo",
+    "writers": [
+      "Andrew Guest"
+    ],
+    "airDate": "2011-02-03",
+    "usViewers": 4.37,
+    "lineCount": 0,
+    "runtimeSeconds": 0
+  },
+  {
+    "season": 2,
+    "episode": 15,
+    "title": "Early 21st Century Romanticism",
+    "director": "Steven Sprung",
+    "writers": [
+      "Karey Dornetto"
+    ],
+    "airDate": "2011-02-10",
+    "usViewers": 3.81,
+    "lineCount": 367,
+    "runtimeSeconds": 1259
+  },
+  {
+    "season": 2,
+    "episode": 16,
+    "title": "Intermediate Documentary Filmmaking",
+    "director": "Joe Russo",
+    "writers": [
+      "Megan Ganz"
+    ],
+    "airDate": "2011-02-17",
+    "usViewers": 4.11,
+    "lineCount": 324,
+    "runtimeSeconds": 1255
+  },
+  {
+    "season": 2,
+    "episode": 17,
+    "title": "Intro to Political Science",
+    "director": "Jay Chandrasekhar",
+    "writers": [
+      "Adam Countee"
+    ],
+    "airDate": "2011-02-24",
+    "usViewers": 3.79,
+    "lineCount": 367,
+    "runtimeSeconds": 1233
+  },
+  {
+    "season": 2,
+    "episode": 18,
+    "title": "Custody Law and Eastern European Diplomacy",
+    "director": "Anthony Russo",
+    "writers": [
+      "Andy Bobrow"
+    ],
+    "airDate": "2011-03-17",
+    "usViewers": 4.15,
+    "lineCount": 374,
+    "runtimeSeconds": 1262
+  },
+  {
+    "season": 2,
+    "episode": 19,
+    "title": "Critical Film Studies",
+    "director": "Richard Ayoade",
+    "writers": [
+      "Sona Panos"
+    ],
+    "airDate": "2011-03-24",
+    "usViewers": 4.46,
+    "lineCount": 339,
+    "runtimeSeconds": 1228
+  },
+  {
+    "season": 2,
+    "episode": 20,
+    "title": "Competitive Wine Tasting",
+    "director": "Joe Russo",
+    "writers": [
+      "Emily Cutler"
+    ],
+    "airDate": "2011-04-14",
+    "usViewers": 3.49,
+    "lineCount": 333,
+    "runtimeSeconds": 1258
+  },
+  {
+    "season": 2,
+    "episode": 21,
+    "title": "Paradigms of Human Memory",
+    "director": "Tristram Shapeero",
+    "writers": [
+      "Chris McKenna"
+    ],
+    "airDate": "2011-04-21",
+    "usViewers": 3.17,
+    "lineCount": 291,
+    "runtimeSeconds": 1238
+  },
+  {
+    "season": 2,
+    "episode": 22,
+    "title": "Applied Anthropology and Culinary Arts",
+    "director": "Jay Chandrasekhar",
+    "writers": [
+      "Karey Dornetto"
+    ],
+    "airDate": "2011-04-28",
+    "usViewers": 3.35,
+    "lineCount": 382,
+    "runtimeSeconds": 1174
+  },
+  {
+    "season": 2,
+    "episode": 23,
+    "title": "A Fistful of Paintballs",
+    "director": "Joe Russo",
+    "writers": [
+      "Andrew Guest"
+    ],
+    "airDate": "2011-05-05",
+    "usViewers": 3.49,
+    "lineCount": 311,
+    "runtimeSeconds": 1274
+  },
+  {
+    "season": 2,
+    "episode": 24,
+    "title": "For a Few Paintballs More",
+    "director": "Joe Russo",
+    "writers": [
+      "Hilary Winston"
+    ],
+    "airDate": "2011-05-12",
+    "usViewers": 3.32,
+    "lineCount": 323,
+    "runtimeSeconds": 1214
+  },
+  {
+    "season": 3,
+    "episode": 1,
+    "title": "Biology 101",
+    "director": "Anthony Russo",
+    "writers": [
+      "Garrett Donovan",
+      "Neil Goldman"
+    ],
+    "airDate": "2011-09-22",
+    "usViewers": 3.93,
+    "lineCount": 309,
+    "runtimeSeconds": 1273
+  },
+  {
+    "season": 3,
+    "episode": 2,
+    "title": "Geography of Global Conflict",
+    "director": "Joe Russo",
+    "writers": [
+      "Andy Bobrow"
+    ],
+    "airDate": "2011-09-29",
+    "usViewers": 3.98,
+    "lineCount": 350,
+    "runtimeSeconds": 1270
+  },
+  {
+    "season": 3,
+    "episode": 3,
+    "title": "Competitive Ecology",
+    "director": "Anthony Russo",
+    "writers": [
+      "Maggie Bandur"
+    ],
+    "airDate": "2011-10-06",
+    "usViewers": 3.35,
+    "lineCount": 438,
+    "runtimeSeconds": 1278
+  },
+  {
+    "season": 3,
+    "episode": 4,
+    "title": "Remedial Chaos Theory",
+    "director": "Jeff Melman",
+    "writers": [
+      "Chris McKenna"
+    ],
+    "airDate": "2011-10-13",
+    "usViewers": 3.78,
+    "lineCount": 354,
+    "runtimeSeconds": 1271
+  },
+  {
+    "season": 3,
+    "episode": 5,
+    "title": "Horror Fiction in Seven Spooky Steps",
+    "director": "Tristram Shapeero",
+    "writers": [
+      "Dan Harmon"
+    ],
+    "airDate": "2011-10-27",
+    "usViewers": 3.42,
+    "lineCount": 383,
+    "runtimeSeconds": 1252
+  },
+  {
+    "season": 3,
+    "episode": 6,
+    "title": "Advanced Gay",
+    "director": "Joe Russo",
+    "writers": [
+      "Matt Murray"
+    ],
+    "airDate": "2011-11-03",
+    "usViewers": 3.84,
+    "lineCount": 363,
+    "runtimeSeconds": 1273
+  },
+  {
+    "season": 3,
+    "episode": 7,
+    "title": "Studies in Modern Movement",
+    "director": "Tristram Shapeero",
+    "writers": [
+      "Adam Countee"
+    ],
+    "airDate": "2011-11-10",
+    "usViewers": 3.49,
+    "lineCount": 329,
+    "runtimeSeconds": 1265
+  },
+  {
+    "season": 3,
+    "episode": 8,
+    "title": "Documentary Filmmaking: Redux",
+    "director": "Joe Russo",
+    "writers": [
+      "Megan Ganz"
+    ],
+    "airDate": "2011-11-17",
+    "usViewers": 3.62,
+    "lineCount": 372,
+    "runtimeSeconds": 1276
+  },
+  {
+    "season": 3,
+    "episode": 9,
+    "title": "Foosball and Nocturnal Vigilantism",
+    "director": "Anthony Russo",
+    "writers": [
+      "Chris Kula"
+    ],
+    "airDate": "2011-12-01",
+    "usViewers": 3.74,
+    "lineCount": 346,
+    "runtimeSeconds": 1267
+  },
+  {
+    "season": 3,
+    "episode": 10,
+    "title": "Regional Holiday Music",
+    "director": "Tristram Shapeero",
+    "writers": [
+      "Steve Basilone",
+      "Annie Mebane"
+    ],
+    "airDate": "2011-12-08",
+    "usViewers": 3.6,
+    "lineCount": 262,
+    "runtimeSeconds": 1268
+  },
+  {
+    "season": 3,
+    "episode": 11,
+    "title": "Urban Matrimony and the Sandwich Arts",
+    "director": "Kyle Newacheck",
+    "writers": [
+      "Vera Santamaria"
+    ],
+    "airDate": "2012-03-15",
+    "usViewers": 4.75,
+    "lineCount": 405,
+    "runtimeSeconds": 1233
+  },
+  {
+    "season": 3,
+    "episode": 12,
+    "title": "Contemporary Impressionists",
+    "director": "Kyle Newacheck",
+    "writers": [
+      "Alex Cooley"
+    ],
+    "airDate": "2012-03-22",
+    "usViewers": 3.87,
+    "lineCount": 328,
+    "runtimeSeconds": 1274
+  },
+  {
+    "season": 3,
+    "episode": 13,
+    "title": "Digital Exploration of Interior Design",
+    "director": "Dan Eckman",
+    "writers": [
+      "Chris McKenna"
+    ],
+    "airDate": "2012-03-29",
+    "usViewers": 3.48,
+    "lineCount": 415,
+    "runtimeSeconds": 1268
+  },
+  {
+    "season": 3,
+    "episode": 14,
+    "title": "Pillows and Blankets",
+    "director": "Tristram Shapeero",
+    "writers": [
+      "Andy Bobrow"
+    ],
+    "airDate": "2012-04-05",
+    "usViewers": 3,
+    "lineCount": 281,
+    "runtimeSeconds": 1266
+  },
+  {
+    "season": 3,
+    "episode": 15,
+    "title": "Origins of Vampire Mythology",
+    "director": "Steven Tsuchida",
+    "writers": [
+      "Dan Harmon"
+    ],
+    "airDate": "2012-04-12",
+    "usViewers": 3.09,
+    "lineCount": 448,
+    "runtimeSeconds": 1263
+  },
+  {
+    "season": 3,
+    "episode": 16,
+    "title": "Virtual Systems Analysis",
+    "director": "Tristram Shapeero",
+    "writers": [
+      "Matt Murray"
+    ],
+    "airDate": "2012-04-19",
+    "usViewers": 2.77,
+    "lineCount": 423,
+    "runtimeSeconds": 1260
+  },
+  {
+    "season": 3,
+    "episode": 17,
+    "title": "Basic Lupine Urology",
+    "director": "Rob Schrab",
+    "writers": [
+      "Megan Ganz"
+    ],
+    "airDate": "2012-04-26",
+    "usViewers": 3.21,
+    "lineCount": 433,
+    "runtimeSeconds": 1241
+  },
+  {
+    "season": 3,
+    "episode": 18,
+    "title": "Course Listing Unavailable",
+    "director": "Tristram Shapeero",
+    "writers": [
+      "Tim Saccardo"
+    ],
+    "airDate": "2012-05-03",
+    "usViewers": 3.2,
+    "lineCount": 315,
+    "runtimeSeconds": 1173
+  },
+  {
+    "season": 3,
+    "episode": 19,
+    "title": "Curriculum Unavailable",
+    "director": "Adam Davidson",
+    "writers": [
+      "Adam Countee"
+    ],
+    "airDate": "2012-05-10",
+    "usViewers": 2.99,
+    "lineCount": 394,
+    "runtimeSeconds": 1264
+  },
+  {
+    "season": 3,
+    "episode": 20,
+    "title": "Digital Estate Planning",
+    "director": "Adam Davidson",
+    "writers": [
+      "Matt Warburton"
+    ],
+    "airDate": "2012-05-17",
+    "usViewers": 2.97,
+    "lineCount": 432,
+    "runtimeSeconds": 1258
+  },
+  {
+    "season": 3,
+    "episode": 21,
+    "title": "The First Chang Dynasty",
+    "director": "Jay Chandrasekhar",
+    "writers": [
+      "Matt Fusfeld",
+      "Alex Cuthbertson"
+    ],
+    "airDate": "2012-05-17",
+    "usViewers": 2.61,
+    "lineCount": 331,
+    "runtimeSeconds": 1266
+  },
+  {
+    "season": 3,
+    "episode": 22,
+    "title": "Introduction to Finality",
+    "director": "Tristram Shapeero",
+    "writers": [
+      "Steve Basilone",
+      "Annie Mebane"
+    ],
+    "airDate": "2012-05-17",
+    "usViewers": 2.48,
+    "lineCount": 357,
+    "runtimeSeconds": 1272
+  },
+  {
+    "season": 4,
+    "episode": 1,
+    "title": "History 101",
+    "director": "Tristram Shapeero",
+    "writers": [
+      "Andy Bobrow"
+    ],
+    "airDate": "2013-02-07",
+    "usViewers": 3.88,
+    "lineCount": 405,
+    "runtimeSeconds": 1275
+  },
+  {
+    "season": 4,
+    "episode": 2,
+    "title": "Paranormal Parentage",
+    "director": "Tristram Shapeero",
+    "writers": [
+      "Megan Ganz"
+    ],
+    "airDate": "2013-02-14",
+    "usViewers": 2.76,
+    "lineCount": 417,
+    "runtimeSeconds": 1280
+  },
+  {
+    "season": 4,
+    "episode": 3,
+    "title": "Conventions of Space and Time",
+    "director": "Michael Patrick Jann",
+    "writers": [
+      "Maggie Bandur"
+    ],
+    "airDate": "2013-02-21",
+    "usViewers": 3.08,
+    "lineCount": 421,
+    "runtimeSeconds": 1282
+  },
+  {
+    "season": 4,
+    "episode": 4,
+    "title": "Alternative History of the German Invasion",
+    "director": "Steven Tsuchida",
+    "writers": [
+      "Ben Wexler"
+    ],
+    "airDate": "2013-02-28",
+    "usViewers": 2.83,
+    "lineCount": 430,
+    "runtimeSeconds": 1276
+  },
+  {
+    "season": 4,
+    "episode": 5,
+    "title": "Cooperative Escapism in Familial Relations",
+    "director": "Tristram Shapeero",
+    "writers": [
+      "Steve Basilone",
+      "Annie Mebane"
+    ],
+    "airDate": "2013-03-07",
+    "usViewers": 3.29,
+    "lineCount": 398,
+    "runtimeSeconds": 1286
+  },
+  {
+    "season": 4,
+    "episode": 6,
+    "title": "Advanced Documentary Filmmaking",
+    "director": "Jay Chandrasekhar",
+    "writers": [
+      "Hunter Covington"
+    ],
+    "airDate": "2013-03-14",
+    "usViewers": 2.58,
+    "lineCount": 425,
+    "runtimeSeconds": 1275
+  },
+  {
+    "season": 4,
+    "episode": 7,
+    "title": "Economics of Marine Biology",
+    "director": "Tricia Brock",
+    "writers": [
+      "Tim Saccardo"
+    ],
+    "airDate": "2013-03-21",
+    "usViewers": 2.95,
+    "lineCount": 400,
+    "runtimeSeconds": 1275
+  },
+  {
+    "season": 4,
+    "episode": 8,
+    "title": "Herstory of Dance",
+    "director": "Tristram Shapeero",
+    "writers": [
+      "Jack Kukoda"
+    ],
+    "airDate": "2013-04-04",
+    "usViewers": 2.32,
+    "lineCount": 389,
+    "runtimeSeconds": 1283
+  },
+  {
+    "season": 4,
+    "episode": 9,
+    "title": "Intro to Felt Surrogacy",
+    "director": "Tristram Shapeero",
+    "writers": [
+      "Gene Hong"
+    ],
+    "airDate": "2013-04-11",
+    "usViewers": 2.84,
+    "lineCount": 280,
+    "runtimeSeconds": 1229
+  },
+  {
+    "season": 4,
+    "episode": 10,
+    "title": "Intro to Knots",
+    "director": "Tristram Shapeero",
+    "writers": [
+      "Andy Bobrow"
+    ],
+    "airDate": "2013-04-18",
+    "usViewers": 3.13,
+    "lineCount": 416,
+    "runtimeSeconds": 1276
+  },
+  {
+    "season": 4,
+    "episode": 11,
+    "title": "Basic Human Anatomy",
+    "director": "Beth McCarthy-Miller",
+    "writers": [
+      "Jim Rash"
+    ],
+    "airDate": "2013-04-25",
+    "usViewers": 2.33,
+    "lineCount": 415,
+    "runtimeSeconds": 1284
+  },
+  {
+    "season": 4,
+    "episode": 12,
+    "title": "Heroic Origins",
+    "director": "Victor Nelli, Jr.",
+    "writers": [
+      "Steve Basilone",
+      "Annie Mebane",
+      "Maggie Bandur"
+    ],
+    "airDate": "2013-05-02",
+    "usViewers": 2.67,
+    "lineCount": 420,
+    "runtimeSeconds": 1272
+  },
+  {
+    "season": 4,
+    "episode": 13,
+    "title": "Advanced Introduction to Finality",
+    "director": "Tristram Shapeero",
+    "writers": [
+      "Megan Ganz"
+    ],
+    "airDate": "2013-05-09",
+    "usViewers": 3.08,
+    "lineCount": 443,
+    "runtimeSeconds": 1278
+  },
+  {
+    "season": 5,
+    "episode": 1,
+    "title": "Repilot",
+    "director": "Tristram Shapeero",
+    "writers": [
+      "Dan Harmon",
+      "Chris McKenna"
+    ],
+    "airDate": "2014-01-02",
+    "usViewers": 3.49,
+    "lineCount": 415,
+    "runtimeSeconds": 1263
+  },
+  {
+    "season": 5,
+    "episode": 2,
+    "title": "Introduction to Teaching",
+    "director": "Jay Chandrasekhar",
+    "writers": [
+      "Andy Bobrow"
+    ],
+    "airDate": "2014-01-02",
+    "usViewers": 3.49,
+    "lineCount": 347,
+    "runtimeSeconds": 1286
+  },
+  {
+    "season": 5,
+    "episode": 3,
+    "title": "Basic Intergluteal Numismatics",
+    "director": "Tristram Shapeero",
+    "writers": [
+      "Erik Sommers"
+    ],
+    "airDate": "2014-01-09",
+    "usViewers": 3.58,
+    "lineCount": 339,
+    "runtimeSeconds": 1283
+  },
+  {
+    "season": 5,
+    "episode": 4,
+    "title": "Cooperative Polygraphy",
+    "director": "Tristram Shapeero",
+    "writers": [
+      "Alex Rubens"
+    ],
+    "airDate": "2014-01-16",
+    "usViewers": 3.07,
+    "lineCount": 416,
+    "runtimeSeconds": 1228
+  },
+  {
+    "season": 5,
+    "episode": 5,
+    "title": "Geothermal Escapism",
+    "director": "Joe Russo",
+    "writers": [
+      "Tim Saccardo"
+    ],
+    "airDate": "2014-01-23",
+    "usViewers": 3.02,
+    "lineCount": 356,
+    "runtimeSeconds": 1285
+  },
+  {
+    "season": 5,
+    "episode": 6,
+    "title": "Analysis of Cork-Based Networking",
+    "director": "Tristram Shapeero",
+    "writers": [
+      "Monica Padrick"
+    ],
+    "airDate": "2014-01-30",
+    "usViewers": 3.01,
+    "lineCount": 348,
+    "runtimeSeconds": 1290
+  },
+  {
+    "season": 5,
+    "episode": 7,
+    "title": "Bondage and Beta Male Sexuality",
+    "director": "Tristram Shapeero",
+    "writers": [
+      "Dan Guterman"
+    ],
+    "airDate": "2014-02-27",
+    "usViewers": 2.56,
+    "lineCount": 403,
+    "runtimeSeconds": 1287
+  },
+  {
+    "season": 5,
+    "episode": 8,
+    "title": "App Development and Condiments",
+    "director": "Rob Schrab",
+    "writers": [
+      "Jordan Blum",
+      "Parker Deay"
+    ],
+    "airDate": "2014-03-06",
+    "usViewers": 2.79,
+    "lineCount": 407,
+    "runtimeSeconds": 1289
+  },
+  {
+    "season": 5,
+    "episode": 9,
+    "title": "VCR Maintenance and Educational Publishing",
+    "director": "Tristram Shapeero",
+    "writers": [
+      "Donald Diego"
+    ],
+    "airDate": "2014-03-13",
+    "usViewers": 2.77,
+    "lineCount": 469,
+    "runtimeSeconds": 1289
+  },
+  {
+    "season": 5,
+    "episode": 10,
+    "title": "Advanced Advanced Dungeons & Dragons",
+    "director": "Joe Russo",
+    "writers": [
+      "Matt Roller"
+    ],
+    "airDate": "2014-03-20",
+    "usViewers": 3.32,
+    "lineCount": 438,
+    "runtimeSeconds": 1283
+  },
+  {
+    "season": 5,
+    "episode": 11,
+    "title": "G.I. Jeff",
+    "director": "Rob Schrab",
+    "writers": [
+      "Dino Stamatopoulos"
+    ],
+    "airDate": "2014-04-03",
+    "usViewers": 2.5,
+    "lineCount": 436,
+    "runtimeSeconds": 1234
+  },
+  {
+    "season": 5,
+    "episode": 12,
+    "title": "Basic Story",
+    "director": "Jay Chandrasekhar",
+    "writers": [
+      "Carol Kolb"
+    ],
+    "airDate": "2014-04-10",
+    "usViewers": 2.56,
+    "lineCount": 382,
+    "runtimeSeconds": 1288
+  },
+  {
+    "season": 5,
+    "episode": 13,
+    "title": "Basic Sandwich",
+    "director": "Rob Schrab",
+    "writers": [
+      "Ryan Ridley"
+    ],
+    "airDate": "2014-04-17",
+    "usViewers": 2.87,
+    "lineCount": 347,
+    "runtimeSeconds": 1289
+  },
+  {
+    "season": 6,
+    "episode": 1,
+    "title": "Ladders",
+    "director": "Rob Schrab",
+    "writers": [
+      "Dan Harmon",
+      "Chris McKenna"
+    ],
+    "airDate": "2015-03-17",
+    "usViewers": null,
+    "lineCount": 439,
+    "runtimeSeconds": 1599
+  },
+  {
+    "season": 6,
+    "episode": 2,
+    "title": "Lawnmower Maintenance and Postnatal Care",
+    "director": "Jim Rash, Nat Faxon",
+    "writers": [
+      "Alex Rubens"
+    ],
+    "airDate": "2015-03-17",
+    "usViewers": null,
+    "lineCount": 448,
+    "runtimeSeconds": 1576
+  },
+  {
+    "season": 6,
+    "episode": 3,
+    "title": "Basic Crisis Room Decorum",
+    "director": "Bobcat Goldthwait",
+    "writers": [
+      "Monica Padrick"
+    ],
+    "airDate": "2015-03-24",
+    "usViewers": null,
+    "lineCount": 369,
+    "runtimeSeconds": 1420
+  },
+  {
+    "season": 6,
+    "episode": 4,
+    "title": "Queer Studies and Advanced Waxing",
+    "director": "Jim Rash, Nat Faxon",
+    "writers": [
+      "Matt Lawton"
+    ],
+    "airDate": "2015-03-31",
+    "usViewers": null,
+    "lineCount": 514,
+    "runtimeSeconds": 1811
+  },
+  {
+    "season": 6,
+    "episode": 5,
+    "title": "Laws of Robotics and Party Rights",
+    "director": "Rob Schrab",
+    "writers": [
+      "Dean Young"
+    ],
+    "airDate": "2015-04-07",
+    "usViewers": null,
+    "lineCount": 494,
+    "runtimeSeconds": 1673
+  },
+  {
+    "season": 6,
+    "episode": 6,
+    "title": "Basic Email Security",
+    "director": "Jay Chandrasekhar",
+    "writers": [
+      "Matt Roller"
+    ],
+    "airDate": "2015-04-14",
+    "usViewers": null,
+    "lineCount": 465,
+    "runtimeSeconds": 1640
+  },
+  {
+    "season": 6,
+    "episode": 7,
+    "title": "Advanced Safety Features",
+    "director": "Rob Schrab",
+    "writers": [
+      "Carol Kolb"
+    ],
+    "airDate": "2015-04-21",
+    "usViewers": null,
+    "lineCount": 583,
+    "runtimeSeconds": 1666
+  },
+  {
+    "season": 6,
+    "episode": 8,
+    "title": "Intro to Recycled Cinema",
+    "director": "Victor Nelli, Jr.",
+    "writers": [
+      "Clay Lapari"
+    ],
+    "airDate": "2015-04-28",
+    "usViewers": null,
+    "lineCount": 492,
+    "runtimeSeconds": 1656
+  },
+  {
+    "season": 6,
+    "episode": 9,
+    "title": "Grifting 101",
+    "director": "Rob Schrab",
+    "writers": [
+      "Ryan Ridley"
+    ],
+    "airDate": "2015-05-05",
+    "usViewers": null,
+    "lineCount": 544,
+    "runtimeSeconds": 1682
+  },
+  {
+    "season": 6,
+    "episode": 10,
+    "title": "Basic RV Repair and Palmistry",
+    "director": "Jay Chandrasekhar",
+    "writers": [
+      "Dan Guterman"
+    ],
+    "airDate": "2015-05-12",
+    "usViewers": null,
+    "lineCount": 432,
+    "runtimeSeconds": 1526
+  },
+  {
+    "season": 6,
+    "episode": 11,
+    "title": "Modern Espionage",
+    "director": "Rob Schrab",
+    "writers": [
+      "Mark Stegemann"
+    ],
+    "airDate": "2015-05-19",
+    "usViewers": null,
+    "lineCount": 428,
+    "runtimeSeconds": 1666
+  },
+  {
+    "season": 6,
+    "episode": 12,
+    "title": "Wedding Videography",
+    "director": "Adam Davidson",
+    "writers": [
+      "Briggs Hatton"
+    ],
+    "airDate": "2015-05-26",
+    "usViewers": null,
+    "lineCount": 464,
+    "runtimeSeconds": 1525
+  },
+  {
+    "season": 6,
+    "episode": 13,
+    "title": "Emotional Consequences of Broadcast Television",
+    "director": "Rob Schrab",
+    "writers": [
+      "Dan Harmon",
+      "Chris McKenna"
+    ],
+    "airDate": "2015-06-02",
+    "usViewers": null,
+    "lineCount": 445,
+    "runtimeSeconds": 1593
+  }
+]
